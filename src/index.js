@@ -10,6 +10,10 @@
 
 export default {
 	async fetch(request, env, ctx) {
-		return new Response("Hello World!");
+		let count = await env.MY_KV.get("visits");
+		count = Number(count || 0) + 1;
+		await env.MY_KV.put("visits", String(count));
+		console.log("count is", count);
+		return new Response('Hello from Jessica\'s first worker! You are visitor number ' + count);
 	},
 };
