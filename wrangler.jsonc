@@ -13,7 +13,7 @@
 	"upload_source_maps": true,
 	"kv_namespaces": [
 		{
-			"binding": "MY_KV_typo",
+			"binding": "MY_KV",
 			"id": "580cea1bb1064517a106acaaca34f869"
 		}
 	]
